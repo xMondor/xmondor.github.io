@@ -1,6 +1,7 @@
 {
   "latest": "2.2.7",
   "message": "Versiune nouă disponibilă!\nAvertizare de vreme rece și risc de îngheț pe pagina Vreme\nEfecte sezoniere opționale (ninsoare), cu buton pe hartă și opțiune în Setări",
+  "web": "1.3.0",
   "snow": true,
   "event": {
     "id": "craciun-2026",
