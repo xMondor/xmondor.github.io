@@ -1,1 +1,11 @@
-{ "latest": "2.2.6", "message": "Versiune nouă disponibilă!\nSecțiunea de donații eliminată (conform politicii Google Play)\nCorectare și optimizare hartă" }
+{
+  "latest": "2.2.7",
+  "message": "Versiune nouă disponibilă!\nAvertizare de vreme rece și risc de îngheț pe pagina Vreme\nEfecte sezoniere opționale (ninsoare), cu buton pe hartă și opțiune în Setări",
+  "snow": true,
+  "event": {
+    "id": "craciun-2026",
+    "text": "Sărbători fericite! Zboară în siguranță. Verifică zonele și vremea înainte de decolare.",
+    "from": "2026-12-24",
+    "until": "2026-12-27"
+  }
+}
